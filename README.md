@@ -169,4 +169,4 @@ Run notebooks 01–04 in order. Intermediate outputs are `data/processed/cleaned
 - Fieberg, C., et al. (2023). Machine learning techniques for cross-sectional equity returns' prediction. *OR Spectrum*, 45, 289–323. [DOI](https://doi.org/10.1007/s00291-022-00693-w)
 - Cakici, N., Fieberg, C., Metko, D., & Zaremba, A. (2023). Machine learning goes global: Cross-sectional return predictability in international stock markets. *Journal of Economic Dynamics and Control*, 104725. [DOI](https://doi.org/10.1016/j.jedc.2023.104725)
 - OECD (2024). *OECD Capital Market Review of Spain 2024*, Annex A. [DOI](https://doi.org/10.1787/478ec2f5-en)
-
+- Staňková, V. (2024). (Out)smart the Peer Group in Market Comparison: Building Business Valuation Multiples by Machine Learning. European Journal of Business Science and Technology, 10(2), 156–172. [DOI](https://doi.org/10.11118/ejobsat.2024.011)
