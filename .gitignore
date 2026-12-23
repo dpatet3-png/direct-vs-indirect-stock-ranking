@@ -1,0 +1,39 @@
+# Virtual environments
+rlv/
+.venv/
+venv/
+.env
+
+# Data and generated results
+/data/
+/models/
+/results/
+
+# Data files
+*.parquet
+*.xlsx
+*.xls
+*.csv
+*.pkl
+*.pickle
+*.joblib
+*.zip
+
+# Feature dictionary
+!**/feature_dictionary.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+/literature/*
+!/literature/feature_dictionary.csv
